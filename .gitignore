@@ -1,0 +1,40 @@
+# ---------------------------------------------------------------- credentials
+# Never commit anything that could carry an API key, token or private key.
+.aspire.env
+*.env
+!*.env.example
+config.env
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+token-*.json
+.netrc
+
+# --------------------------------------------------------------- build output
+/bin/
+/aspire
+*.exe
+*.dll
+*.so
+*.dylib
+*.test
+*.out
+/dist/
+
+# ---------------------------------------------------------------------- tools
+# Go coverage and profiling artefacts
+coverage.txt
+coverage.html
+*.prof
+go.work
+go.work.sum
+vendor/
+
+# ------------------------------------------------------------------ editor/OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*~
